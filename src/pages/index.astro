@@ -1,17 +1,40 @@
 ---
-
+// You can import a Layout here if you want
 ---
 
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Astro + Cloudflare Proxy</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<h1>Contact Us</h1>
+
+		<form action="https://myproject.artreiss.workers.dev" method="POST">
+			<div>
+				<input type="text" name="name" required placeholder="Your Name">
+			</div>
+			<br />
+			<div>
+				<input type="email" name="email" required placeholder="Email Address">
+			</div>
+			<br />
+			<div>
+				<textarea name="message" required placeholder="Your Message" rows="5"></textarea>
+			</div>
+			<br />
+			<button type="submit">Submit Form</button>
+		</form>
+
+		<style>
+			/* Optional: basic styling to make it look clean */
+			form { max-width: 400px; margin: 2rem 0; }
+			input, textarea { width: 100%; padding: 8px; margin-bottom: 10px; }
+			button { cursor: pointer; background: #0070f3; color: white; border: none; padding: 10px 20px; }
+		</style>
 	</body>
 </html>
+
+//test
